@@ -149,7 +149,7 @@ export default function CreateRequest() {
                     step > s.id
                       ? "bg-emerald-500 text-white"
                       : step === s.id
-                      ? "bg-amber-600 text-white"
+                      ? "bg-blue-600 text-white"
                       : "bg-stone-200 text-stone-400"
                   }`}
                 >
@@ -186,7 +186,7 @@ export default function CreateRequest() {
                       onClick={() => setForm((f) => ({ ...f, propertyType: t }))}
                       className={`rounded-xl border-2 py-3 text-sm font-semibold transition-all ${
                         form.propertyType === t
-                          ? "border-amber-500 bg-amber-50 text-amber-700"
+                          ? "border-blue-500 bg-blue-50 text-blue-700"
                           : "border-stone-200 bg-white text-stone-600 hover:border-stone-300"
                       }`}
                     >
@@ -219,7 +219,7 @@ export default function CreateRequest() {
                       onClick={() => setForm((f) => ({ ...f, budgetRange: b.label }))}
                       className={`rounded-xl border-2 px-4 py-3 text-left text-sm font-medium transition-all ${
                         form.budgetRange === b.label
-                          ? "border-amber-500 bg-amber-50 text-amber-700"
+                          ? "border-blue-500 bg-blue-50 text-blue-700"
                           : "border-stone-200 bg-white text-stone-600 hover:border-stone-300"
                       }`}
                     >
@@ -249,7 +249,7 @@ export default function CreateRequest() {
                       onClick={() => toggleMulti("renovationScope", s)}
                       className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-all ${
                         form.renovationScope.includes(s)
-                          ? "border-amber-500 bg-amber-50 text-amber-700"
+                          ? "border-blue-500 bg-blue-50 text-blue-700"
                           : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
                       }`}
                     >
@@ -272,7 +272,7 @@ export default function CreateRequest() {
                       onClick={() => toggleMulti("preferredStyles", s)}
                       className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-all disabled:opacity-40 ${
                         form.preferredStyles.includes(s)
-                          ? "border-amber-500 bg-amber-50 text-amber-700"
+                          ? "border-blue-500 bg-blue-50 text-blue-700"
                           : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
                       }`}
                     >
@@ -291,7 +291,7 @@ export default function CreateRequest() {
                       onClick={() => setForm((f) => ({ ...f, timeline: t }))}
                       className={`rounded-xl border-2 px-4 py-2.5 text-left text-sm font-medium transition-all ${
                         form.timeline === t
-                          ? "border-amber-500 bg-amber-50 text-amber-700"
+                          ? "border-blue-500 bg-blue-50 text-blue-700"
                           : "border-stone-200 bg-white text-stone-600 hover:border-stone-300"
                       }`}
                     >
@@ -328,8 +328,8 @@ export default function CreateRequest() {
                 {...getRootProps()}
                 className={`rounded-2xl border-2 border-dashed p-10 text-center transition-all cursor-pointer ${
                   isDragActive
-                    ? "border-amber-400 bg-amber-50"
-                    : "border-stone-200 bg-stone-50 hover:border-amber-300 hover:bg-amber-50/50"
+                    ? "border-blue-400 bg-blue-50"
+                    : "border-stone-200 bg-stone-50 hover:border-blue-300 hover:bg-blue-50/50"
                 }`}
               >
                 <input {...getInputProps()} />
@@ -364,7 +364,7 @@ export default function CreateRequest() {
                   {form.files.length < 6 && (
                     <button
                       onClick={() => document.querySelector<HTMLInputElement>('input[type="file"]')?.click()}
-                      className="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-stone-200 p-3 text-stone-300 hover:border-amber-300 hover:text-amber-400 transition-colors"
+                      className="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-stone-200 p-3 text-stone-300 hover:border-blue-300 hover:text-blue-400 transition-colors"
                     >
                       <Plus className="h-6 w-6" />
                       <span className="mt-1 text-xs">Add more</span>
@@ -373,7 +373,7 @@ export default function CreateRequest() {
                 </div>
               )}
 
-              <div className="rounded-xl bg-amber-50 p-3.5 text-xs text-amber-700">
+              <div className="rounded-xl bg-blue-50 p-3.5 text-xs text-blue-700">
                 <strong>Privacy note:</strong> Floor plans help designers quote accurately. No
                 personal information should be visible in your uploaded files — please blur or crop
                 out any names, phone numbers, or addresses before uploading.

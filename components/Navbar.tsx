@@ -32,11 +32,11 @@ export default function Navbar({ role = "guest", notificationCount = 0 }: Navbar
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600">
               <Home className="h-4 w-4 text-white" strokeWidth={2.5} />
             </div>
             <span className="text-lg font-bold text-stone-900">
-              Reno<span className="text-amber-600">Hub</span>
+              Reno<span className="text-blue-600">Hub</span>
             </span>
           </Link>
 
@@ -64,7 +64,7 @@ export default function Navbar({ role = "guest", notificationCount = 0 }: Navbar
                 <button className="relative btn-ghost">
                   <Bell className="h-4 w-4" />
                   {notificationCount > 0 && (
-                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-amber-600 text-[10px] font-bold text-white">
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-blue-600 text-[10px] font-bold text-white">
                       {notificationCount}
                     </span>
                   )}
@@ -74,8 +74,8 @@ export default function Navbar({ role = "guest", notificationCount = 0 }: Navbar
                     onClick={() => setProfileOpen(!profileOpen)}
                     className="flex items-center gap-2 rounded-xl border border-stone-200 bg-white px-3 py-2 text-sm font-medium text-stone-700 hover:bg-stone-50"
                   >
-                    <div className="h-6 w-6 rounded-full bg-amber-100 flex items-center justify-center">
-                      <span className="text-xs font-bold text-amber-700">H</span>
+                    <div className="h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center">
+                      <span className="text-xs font-bold text-blue-700">H</span>
                     </div>
                     <span className="hidden sm:block">My Account</span>
                     <ChevronDown className="h-3.5 w-3.5 text-stone-400" />
@@ -109,7 +109,7 @@ export default function Navbar({ role = "guest", notificationCount = 0 }: Navbar
                 <button className="relative btn-ghost">
                   <Bell className="h-4 w-4" />
                   {notificationCount > 0 && (
-                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-amber-600 text-[10px] font-bold text-white">
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-blue-600 text-[10px] font-bold text-white">
                       {notificationCount}
                     </span>
                   )}

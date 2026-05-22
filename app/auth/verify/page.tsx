@@ -17,11 +17,11 @@ function VerifyContent() {
       <div className="border-b border-stone-100 bg-white px-4 py-4">
         <div className="mx-auto max-w-7xl">
           <Link href="/" className="flex items-center gap-2 w-fit">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600">
               <Home className="h-4 w-4 text-white" strokeWidth={2.5} />
             </div>
             <span className="text-lg font-bold text-stone-900">
-              Reno<span className="text-amber-600">Hub</span>
+              Reno<span className="text-blue-600">Hub</span>
             </span>
           </Link>
         </div>
@@ -30,8 +30,8 @@ function VerifyContent() {
       <div className="flex flex-1 items-center justify-center px-4 py-16">
         <div className="w-full max-w-md text-center">
           {/* Email icon animation */}
-          <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-amber-50 border-4 border-amber-100">
-            <Mail className="h-9 w-9 text-amber-600" />
+          <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-blue-50 border-4 border-blue-100">
+            <Mail className="h-9 w-9 text-blue-600" />
           </div>
 
           <h1 className="mb-3 text-3xl font-bold text-stone-900">Check your inbox</h1>
@@ -71,7 +71,7 @@ function VerifyContent() {
           </div>
 
           {/* Timer warning */}
-          <div className="mb-6 flex items-center justify-center gap-2 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-700">
+          <div className="mb-6 flex items-center justify-center gap-2 rounded-xl bg-blue-50 px-4 py-3 text-sm text-blue-700">
             <Clock className="h-4 w-4 shrink-0" />
             Link expires in <strong>15 minutes</strong>
           </div>
@@ -100,7 +100,7 @@ function VerifyContent() {
 
           <p className="mt-6 text-xs text-stone-400">
             Wrong email?{" "}
-            <Link href="/auth/login" className="text-amber-600 hover:underline">
+            <Link href="/auth/login" className="text-blue-600 hover:underline">
               Go back
             </Link>
           </p>

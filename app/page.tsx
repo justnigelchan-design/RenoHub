@@ -135,20 +135,20 @@ export default function LandingPage() {
       <Navbar role="guest" />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-stone-900 via-stone-800 to-stone-900 px-4 py-24 sm:py-32">
+      <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-blue-950 px-4 py-24 sm:py-32">
         <div className="absolute inset-0 opacity-10">
-          <div className="absolute left-1/4 top-0 h-96 w-96 rounded-full bg-amber-400 blur-3xl" />
-          <div className="absolute right-1/4 bottom-0 h-96 w-96 rounded-full bg-amber-600 blur-3xl" />
+          <div className="absolute left-1/4 top-0 h-96 w-96 rounded-full bg-blue-400 blur-3xl" />
+          <div className="absolute right-1/4 bottom-0 h-96 w-96 rounded-full bg-blue-600 blur-3xl" />
         </div>
         <div className="relative mx-auto max-w-4xl text-center">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-1.5 text-sm font-medium text-amber-300">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1.5 text-sm font-medium text-blue-300">
             <Zap className="h-3.5 w-3.5" />
             Singapore&apos;s first anonymous renovation marketplace
           </div>
           <h1 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
             Get renovation quotes
             <br />
-            <span className="text-amber-400">without revealing who you are</span>
+            <span className="text-blue-400">without revealing who you are</span>
           </h1>
           <p className="mx-auto mb-10 max-w-2xl text-lg text-stone-300">
             Upload your floor plan. Receive detailed quotes from Singapore&apos;s top
@@ -158,7 +158,7 @@ export default function LandingPage() {
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <Link
               href="/auth/login?register=true"
-              className="btn-primary gap-2 px-7 py-3.5 text-base shadow-lg shadow-amber-900/30"
+              className="btn-primary gap-2 px-7 py-3.5 text-base shadow-lg shadow-blue-900/30"
             >
               Start for free <ArrowRight className="h-4 w-4" />
             </Link>
@@ -192,7 +192,7 @@ export default function LandingPage() {
             {howItWorks.map((item) => (
               <div key={item.step} className="relative">
                 <div className="mb-4 flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-600">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-600">
                     <item.icon className="h-5 w-5 text-white" />
                   </div>
                   <span className="text-3xl font-black text-stone-100">{item.step}</span>
@@ -216,9 +216,9 @@ export default function LandingPage() {
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {features.map((f) => (
-              <div key={f.title} className="rounded-2xl border border-stone-100 p-6 hover:border-amber-200 hover:shadow-md transition-all">
-                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-amber-50">
-                  <f.icon className="h-5 w-5 text-amber-600" />
+              <div key={f.title} className="rounded-2xl border border-stone-100 p-6 hover:border-blue-200 hover:shadow-md transition-all">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50">
+                  <f.icon className="h-5 w-5 text-blue-600" />
                 </div>
                 <h3 className="mb-2 text-sm font-semibold text-stone-900">{f.title}</h3>
                 <p className="text-sm leading-relaxed text-stone-500">{f.description}</p>
@@ -239,12 +239,12 @@ export default function LandingPage() {
               <div key={t.name} className="card p-6">
                 <div className="mb-3 flex gap-0.5">
                   {Array.from({ length: t.rating }).map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
+                    <Star key={i} className="h-4 w-4 fill-blue-400 text-blue-400" />
                   ))}
                 </div>
                 <p className="mb-4 text-sm leading-relaxed text-stone-600">&ldquo;{t.quote}&rdquo;</p>
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-100 text-xs font-bold text-amber-700">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-blue-100 text-xs font-bold text-blue-700">
                     {t.avatar}
                   </div>
                   <div>
@@ -304,18 +304,18 @@ export default function LandingPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-amber-600 px-4 py-16">
+      <section className="bg-blue-700 px-4 py-16">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="mb-4 text-3xl font-bold text-white">
             Ready to find your perfect designer?
           </h2>
-          <p className="mb-8 text-amber-100">
+          <p className="mb-8 text-blue-100">
             Create your first renovation request in under 5 minutes. No personal
             details shared until you&apos;re ready.
           </p>
           <Link
             href="/auth/login?register=true"
-            className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-amber-700 shadow-lg transition-all hover:bg-amber-50"
+            className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-blue-700 shadow-lg transition-all hover:bg-blue-50"
           >
             Get started — it&apos;s free <ArrowRight className="h-4 w-4" />
           </Link>
@@ -327,7 +327,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-5xl">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <div className="flex items-center gap-2">
-              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-600">
+              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-blue-600">
                 <span className="text-xs font-bold text-white">R</span>
               </div>
               <span className="font-bold text-stone-900">RenoHub</span>
@@ -340,7 +340,7 @@ export default function LandingPage() {
             </div>
           </div>
           <p className="mt-6 text-center text-xs text-stone-400">
-            © 2024 RenoHub Pte. Ltd. · Registered in Singapore · UEN 202412345Z
+            © 2026 RenoHub · Singapore
           </p>
         </div>
       </footer>

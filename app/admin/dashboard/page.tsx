@@ -63,7 +63,7 @@ export default function AdminDashboard() {
       <nav className="sticky top-0 z-50 border-b border-stone-200 bg-stone-900 px-4 py-3">
         <div className="mx-auto max-w-7xl flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-500">
               <Home className="h-4 w-4 text-stone-900" strokeWidth={2.5} />
             </div>
             <span className="text-base font-bold text-white">RenoHub</span>
@@ -95,7 +95,7 @@ export default function AdminDashboard() {
             <button key={key} onClick={() => setActiveTab(key)}
               className={`flex items-center gap-1.5 whitespace-nowrap -mb-px px-4 pb-3 text-sm font-semibold transition-colors ${
                 activeTab === key
-                  ? "border-b-2 border-amber-600 text-amber-600"
+                  ? "border-b-2 border-blue-600 text-blue-600"
                   : "text-stone-500 hover:text-stone-700"
               }`}>
               <Icon className="h-4 w-4" />
@@ -115,11 +115,11 @@ export default function AdminDashboard() {
             {/* KPI grid */}
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
               {[
-                { label: "Total requests", value: mockRequests.length + 38, color: "text-amber-600" },
+                { label: "Total requests", value: mockRequests.length + 38, color: "text-blue-600" },
                 { label: "Active requests", value: mockRequests.filter((r) => r.status === "active").length + 12 },
                 { label: "Total quotes", value: mockQuotes.length + 102 },
                 { label: "Approved IDs", value: approvedIDs.length, color: "text-emerald-600" },
-                { label: "Pending IDs", value: pendingIDs.length, color: "text-amber-600" },
+                { label: "Pending IDs", value: pendingIDs.length, color: "text-blue-600" },
                 { label: "Flagged msgs", value: flaggedMessages.length, color: "text-rose-600" },
               ].map(({ label, value, color }) => (
                 <div key={label} className="card p-4 text-center">
@@ -202,7 +202,7 @@ export default function AdminDashboard() {
             {pendingIDs.length > 0 && (
               <div className="card overflow-hidden">
                 <div className="border-b border-stone-100 px-5 py-4 flex items-center gap-2">
-                  <div className="h-2 w-2 rounded-full bg-amber-500" />
+                  <div className="h-2 w-2 rounded-full bg-blue-500" />
                   <h2 className="text-sm font-bold text-stone-900">Pending Approval ({pendingIDs.length})</h2>
                 </div>
                 <div className="divide-y divide-stone-50">
@@ -289,7 +289,7 @@ export default function AdminDashboard() {
                           <td className="px-5 py-3.5 text-sm text-stone-700">{id.yearsExperience}y</td>
                           <td className="px-5 py-3.5">
                             <span className="flex items-center gap-1 text-sm">
-                              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                              <Star className="h-3.5 w-3.5 fill-blue-400 text-blue-400" />
                               {id.rating}
                             </span>
                           </td>
@@ -352,7 +352,7 @@ export default function AdminDashboard() {
                   <tbody>
                     {filteredRequests.map((r) => (
                       <tr key={r.id} className="border-b border-stone-50 hover:bg-stone-50/50">
-                        <td className="px-5 py-3.5 font-mono text-sm font-bold text-amber-600">{r.anonymousId}</td>
+                        <td className="px-5 py-3.5 font-mono text-sm font-bold text-blue-600">{r.anonymousId}</td>
                         <td className="px-5 py-3.5 text-sm text-stone-700">{r.propertyType} · {r.propertySize}sqft</td>
                         <td className="px-5 py-3.5 text-sm text-stone-700">{formatCurrency(r.budgetMin)}–{formatCurrency(r.budgetMax)}</td>
                         <td className="px-5 py-3.5 text-sm text-stone-700">{r.quotesCount}</td>
@@ -377,7 +377,7 @@ export default function AdminDashboard() {
         {/* Flagged chats */}
         {activeTab === "flagged" && (
           <div className="space-y-4">
-            <div className="flex items-start gap-2.5 rounded-xl border border-amber-100 bg-amber-50 p-4 text-sm text-amber-700">
+            <div className="flex items-start gap-2.5 rounded-xl border border-blue-100 bg-blue-50 p-4 text-sm text-blue-700">
               <Flag className="h-4 w-4 shrink-0 mt-0.5" />
               <div>
                 <strong>Flagged messages</strong> are conversations where our system detected an attempt to share contact
@@ -392,10 +392,10 @@ export default function AdminDashboard() {
               </div>
             ) : (
               flaggedMessages.map((msg) => (
-                <div key={msg.id} className="card border-amber-100 p-5">
+                <div key={msg.id} className="card border-blue-100 p-5">
                   <div className="flex items-start justify-between gap-4 mb-3">
                     <div className="flex items-center gap-2">
-                      <AlertTriangle className="h-4 w-4 text-amber-500" />
+                      <AlertTriangle className="h-4 w-4 text-blue-500" />
                       <span className="text-sm font-semibold text-stone-900">
                         Contact info detected — auto-masked
                       </span>
@@ -408,7 +408,7 @@ export default function AdminDashboard() {
                   <div className="flex items-center justify-between">
                     <div className="text-xs text-stone-400">
                       Sent by: <span className="font-medium text-stone-600">{msg.senderAlias}</span> in request{" "}
-                      <span className="font-mono text-amber-600">RQ-2024-0042</span>
+                      <span className="font-mono text-blue-600">RQ-2024-0042</span>
                     </div>
                     <div className="flex gap-2">
                       <button className="rounded-lg border border-stone-200 px-3 py-1.5 text-xs font-medium text-stone-600 hover:bg-stone-50">
@@ -437,7 +437,7 @@ export default function AdminDashboard() {
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-mono text-sm font-bold text-amber-600">{d.requestId}</span>
+                        <span className="font-mono text-sm font-bold text-blue-600">{d.requestId}</span>
                         <span className={d.status === "open" ? "badge-pending" : "badge-closed"}>{d.status}</span>
                       </div>
                       <p className="text-sm text-stone-700 mt-0.5">{d.type}</p>

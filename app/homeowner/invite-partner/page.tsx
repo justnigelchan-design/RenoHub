@@ -57,7 +57,7 @@ function InvitePartnerForm() {
               <div className="mb-6 rounded-xl bg-stone-50 p-4 text-sm">
                 <p className="font-medium text-stone-700 mb-2">For project:</p>
                 <div className="flex items-center gap-2">
-                  <span className="font-mono text-sm font-bold text-amber-600">RQ-2024-0042</span>
+                  <span className="font-mono text-sm font-bold text-blue-600">RQ-2024-0042</span>
                   <span className="badge-active">Active</span>
                 </div>
                 <p className="mt-1 text-xs text-stone-400">HDB · 1,000 sqft · S$50K–S$80K</p>

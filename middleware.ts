@@ -30,12 +30,12 @@ export async function middleware(request: NextRequest) {
 
   const { pathname } = request.nextUrl;
 
-  // Protected routes — redirect to login if not authenticated
+  // Only protect these routes — everything else is public
   const protectedPrefixes = ["/homeowner", "/id/dashboard", "/id/submit-quote", "/admin"];
   const isProtected = protectedPrefixes.some((p) => pathname.startsWith(p));
 
   if (isProtected && !session) {
-    return NextResponse.redirect(new URL("/auth/login", request.url));
+    return NextResponse.redirect(new URL(`/auth/login?next=${pathname}`, request.url));
   }
 
   return response;

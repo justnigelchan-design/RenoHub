@@ -75,7 +75,7 @@ export default function HomeownerDashboard() {
         {/* Stats row */}
         <div className="mb-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
-            { icon: FileText, label: "Requests", value: requests.length, color: "bg-amber-50 text-amber-600" },
+            { icon: FileText, label: "Requests", value: requests.length, color: "bg-blue-50 text-blue-600" },
             { icon: TrendingUp, label: "Quotes received", value: quotes.length, color: "bg-emerald-50 text-emerald-600" },
             { icon: Users, label: "Shortlisted IDs", value: 2, color: "bg-sky-50 text-sky-600" },
             { icon: MessageSquare, label: "Unread messages", value: unreadCount, color: "bg-violet-50 text-violet-600" },
@@ -98,13 +98,13 @@ export default function HomeownerDashboard() {
               onClick={() => setActiveTab(tab)}
               className={`-mb-px mr-6 pb-3 text-sm font-semibold capitalize transition-colors ${
                 activeTab === tab
-                  ? "border-b-2 border-amber-600 text-amber-600"
+                  ? "border-b-2 border-blue-600 text-blue-600"
                   : "text-stone-500 hover:text-stone-700"
               }`}
             >
               {tab}
               {tab === "notifications" && unreadCount > 0 && (
-                <span className="ml-1.5 rounded-full bg-amber-600 px-1.5 py-0.5 text-[10px] text-white">
+                <span className="ml-1.5 rounded-full bg-blue-600 px-1.5 py-0.5 text-[10px] text-white">
                   {unreadCount}
                 </span>
               )}
@@ -126,8 +126,8 @@ export default function HomeownerDashboard() {
                     {/* Request header */}
                     <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                       <div className="flex items-start gap-3">
-                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-50">
-                          <FileText className="h-5 w-5 text-amber-600" />
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50">
+                          <FileText className="h-5 w-5 text-blue-600" />
                         </div>
                         <div>
                           <div className="flex flex-wrap items-center gap-2">
@@ -152,7 +152,7 @@ export default function HomeownerDashboard() {
                         <span key={s} className="rounded-full bg-stone-100 px-2.5 py-0.5 text-xs text-stone-600">{s}</span>
                       ))}
                       {req.renovationScope.slice(0, 3).map((s) => (
-                        <span key={s} className="rounded-full bg-amber-50 px-2.5 py-0.5 text-xs text-amber-700">{s}</span>
+                        <span key={s} className="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs text-blue-700">{s}</span>
                       ))}
                       {req.renovationScope.length > 3 && (
                         <span className="rounded-full bg-stone-100 px-2.5 py-0.5 text-xs text-stone-400">
@@ -182,7 +182,7 @@ export default function HomeownerDashboard() {
                             </div>
                           )}
                           <div className="flex items-center gap-1">
-                            <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                            <Star className="h-3.5 w-3.5 fill-blue-400 text-blue-400" />
                             <span className="font-semibold text-stone-900">
                               {(requestQuotes.reduce((a, q) => a + q.idRating, 0) / requestQuotes.length).toFixed(1)}
                             </span>
@@ -237,7 +237,7 @@ export default function HomeownerDashboard() {
           <div className="space-y-2">
             {notifications.map((n) => (
               <Link key={n.id} href={n.linkTo || "#"}>
-                <div className={`card flex items-start gap-4 p-4 transition-all hover:border-amber-200 hover:shadow-md ${!n.read ? "bg-amber-50/50 border-amber-100" : ""}`}>
+                <div className={`card flex items-start gap-4 p-4 transition-all hover:border-blue-200 hover:shadow-md ${!n.read ? "bg-blue-50/50 border-blue-100" : ""}`}>
                   <div className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full ${
                     n.type === "new_quote" ? "bg-emerald-100" : n.type === "message" ? "bg-sky-100" : "bg-stone-100"
                   }`}>
@@ -259,7 +259,7 @@ export default function HomeownerDashboard() {
                     <p className="mt-0.5 text-xs text-stone-500 truncate">{n.body}</p>
                   </div>
                   {!n.read && (
-                    <div className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-amber-500" />
+                    <div className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-blue-500" />
                   )}
                 </div>
               </Link>

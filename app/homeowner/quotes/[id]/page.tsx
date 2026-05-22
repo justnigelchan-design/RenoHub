@@ -70,7 +70,7 @@ export default function QuoteComparisonPage() {
             </Link>
             <h1 className="text-2xl font-bold text-stone-900">Quote Comparison</h1>
             <p className="mt-0.5 text-sm text-stone-500">
-              <span className="font-mono font-semibold text-amber-600">RQ-2024-0042</span> · {quotes.length} quotes received
+              <span className="font-mono font-semibold text-blue-600">RQ-2024-0042</span> · {quotes.length} quotes received
             </p>
           </div>
           <div className="hidden sm:flex items-center gap-2 text-xs text-stone-400 bg-white border border-stone-200 rounded-xl px-3 py-2">
@@ -90,7 +90,7 @@ export default function QuoteComparisonPage() {
                 key={quote.id}
                 className={cn(
                   "card overflow-hidden transition-all",
-                  isSelected && "ring-2 ring-amber-500 shadow-md"
+                  isSelected && "ring-2 ring-blue-500 shadow-md"
                 )}
               >
                 {/* Header */}
@@ -99,7 +99,7 @@ export default function QuoteComparisonPage() {
                     <div>
                       <p className="text-sm font-bold text-stone-900 leading-tight">{quote.idCompanyName}</p>
                       <div className="flex items-center gap-1 mt-0.5">
-                        <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+                        <Star className="h-3 w-3 fill-blue-400 text-blue-400" />
                         <span className="text-xs font-semibold text-stone-700">{quote.idRating}</span>
                         <span className="text-xs text-stone-400">({quote.idReviewCount} reviews)</span>
                       </div>
@@ -167,12 +167,12 @@ export default function QuoteComparisonPage() {
 
                   {/* Private notes */}
                   {(quoteNotes.homeowner || quoteNotes.partner) && (
-                    <div className="rounded-lg bg-amber-50 p-2.5 mb-3 text-xs">
+                    <div className="rounded-lg bg-blue-50 p-2.5 mb-3 text-xs">
                       {quoteNotes.homeowner && (
-                        <p className="text-amber-700"><strong>You:</strong> {quoteNotes.homeowner}</p>
+                        <p className="text-blue-700"><strong>You:</strong> {quoteNotes.homeowner}</p>
                       )}
                       {quoteNotes.partner && (
-                        <p className="text-amber-700 mt-1"><strong>Partner:</strong> {quoteNotes.partner}</p>
+                        <p className="text-blue-700 mt-1"><strong>Partner:</strong> {quoteNotes.partner}</p>
                       )}
                     </div>
                   )}
@@ -191,8 +191,8 @@ export default function QuoteComparisonPage() {
                         className={cn(
                           "flex-1 rounded-lg border py-1.5 text-xs font-semibold transition-all",
                           isSelected
-                            ? "border-amber-500 bg-amber-50 text-amber-700"
-                            : "border-stone-200 bg-white text-stone-600 hover:border-amber-300"
+                            ? "border-blue-500 bg-blue-50 text-blue-700"
+                            : "border-stone-200 bg-white text-stone-600 hover:border-blue-300"
                         )}
                       >
                         {isSelected ? <><CheckCircle2 className="inline h-3 w-3 mr-1" />Selected</> : "Compare"}
@@ -257,7 +257,7 @@ export default function QuoteComparisonPage() {
                       label: "Rating",
                       render: (q: typeof comparing[0]) => (
                         <span className="flex items-center gap-1">
-                          <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                          <Star className="h-3.5 w-3.5 fill-blue-400 text-blue-400" />
                           {q.idRating} ({q.idReviewCount})
                         </span>
                       ),

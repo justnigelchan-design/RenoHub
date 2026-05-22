@@ -49,11 +49,11 @@ function LoginForm() {
       <div className="border-b border-stone-100 bg-white px-4 py-4">
         <div className="mx-auto max-w-7xl flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600">
               <Home className="h-4 w-4 text-white" strokeWidth={2.5} />
             </div>
             <span className="text-lg font-bold text-stone-900">
-              Reno<span className="text-amber-600">Hub</span>
+              Reno<span className="text-blue-600">Hub</span>
             </span>
           </Link>
           <Link href="/" className="btn-ghost flex items-center gap-1.5 text-sm">
@@ -71,7 +71,7 @@ function LoginForm() {
                 onClick={() => setMode("homeowner")}
                 className={`flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all ${
                   mode === "homeowner"
-                    ? "bg-amber-600 text-white shadow-sm"
+                    ? "bg-blue-600 text-white shadow-sm"
                     : "text-stone-500 hover:text-stone-900"
                 }`}
               >
@@ -95,12 +95,12 @@ function LoginForm() {
             <div className="mb-6 text-center">
               <div
                 className={`mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl ${
-                  mode === "homeowner" ? "bg-amber-50" : "bg-sky-50"
+                  mode === "homeowner" ? "bg-blue-50" : "bg-sky-50"
                 }`}
               >
                 <Mail
                   className={`h-6 w-6 ${
-                    mode === "homeowner" ? "text-amber-600" : "text-sky-600"
+                    mode === "homeowner" ? "text-blue-600" : "text-sky-600"
                   }`}
                 />
               </div>
@@ -149,7 +149,7 @@ function LoginForm() {
                 disabled={loading || !email}
                 className={`w-full rounded-xl py-3 text-sm font-semibold text-white shadow-sm transition-all active:scale-[0.98] disabled:opacity-50 ${
                   mode === "homeowner"
-                    ? "bg-amber-600 hover:bg-amber-700"
+                    ? "bg-blue-600 hover:bg-blue-700"
                     : "bg-sky-600 hover:bg-sky-700"
                 }`}
               >
@@ -196,7 +196,7 @@ function LoginForm() {
                 Looking to renovate?{" "}
                 <button
                   onClick={() => setMode("homeowner")}
-                  className="text-amber-600 hover:underline font-medium"
+                  className="text-blue-600 hover:underline font-medium"
                 >
                   Sign up as homeowner
                 </button>

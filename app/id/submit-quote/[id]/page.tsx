@@ -98,7 +98,7 @@ export default function SubmitQuotePage() {
           <h1 className="text-2xl font-bold text-stone-900">Submit Quote</h1>
           <p className="mt-0.5 text-sm text-stone-500">
             For anonymous request{" "}
-            <span className="font-mono font-semibold text-amber-600">{request.anonymousId}</span>
+            <span className="font-mono font-semibold text-blue-600">{request.anonymousId}</span>
           </p>
         </div>
 
@@ -124,7 +124,7 @@ export default function SubmitQuotePage() {
             </div>
           </div>
           {request.specialRequirements && (
-            <div className="mt-3 rounded-lg bg-amber-50 p-2.5 text-xs text-amber-700">
+            <div className="mt-3 rounded-lg bg-blue-50 p-2.5 text-xs text-blue-700">
               <strong>Special requirements:</strong> {request.specialRequirements}
             </div>
           )}

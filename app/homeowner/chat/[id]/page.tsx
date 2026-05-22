@@ -20,13 +20,13 @@ import { createClient } from "@/lib/supabase";
 import type { ChatMessage } from "@/lib/types";
 
 const SENDER_STYLES = {
-  homeowner: "bg-amber-600 text-white self-end",
+  homeowner: "bg-blue-600 text-white self-end",
   partner: "bg-violet-500 text-white self-end",
   id: "bg-white border border-stone-200 text-stone-800 self-start",
 };
 
 const LABEL_STYLES = {
-  homeowner: "text-right text-amber-600",
+  homeowner: "text-right text-blue-600",
   partner: "text-right text-violet-600",
   id: "text-left text-stone-500",
 };
@@ -152,7 +152,7 @@ export default function ChatPage() {
                 onClick={() => setActiveThread(id.userId)}
                 className={`w-full flex items-start gap-3 rounded-xl p-3 text-left transition-all ${
                   activeThread === id.userId
-                    ? "bg-amber-50 border border-amber-200"
+                    ? "bg-blue-50 border border-blue-200"
                     : "hover:bg-stone-50"
                 }`}
               >
@@ -172,7 +172,7 @@ export default function ChatPage() {
             <div className="mt-4 rounded-xl border border-dashed border-stone-200 p-4 text-center">
               <Users className="mx-auto mb-1 h-5 w-5 text-stone-300" />
               <p className="text-xs text-stone-400">Shortlist more designers to chat</p>
-              <Link href="/homeowner/quotes/req_001" className="mt-2 block text-xs font-semibold text-amber-600 hover:underline">
+              <Link href="/homeowner/quotes/req_001" className="mt-2 block text-xs font-semibold text-blue-600 hover:underline">
                 View all quotes →
               </Link>
             </div>
@@ -242,7 +242,7 @@ export default function ChatPage() {
                       {msg.content}
                     </div>
                     {msg.flagged && (
-                      <div className="mt-1 flex items-center gap-1.5 text-xs text-amber-600">
+                      <div className="mt-1 flex items-center gap-1.5 text-xs text-blue-600">
                         <AlertTriangle className="h-3 w-3" />
                         Contact info detected and removed
                       </div>
@@ -256,7 +256,7 @@ export default function ChatPage() {
 
           {/* Contact info warning */}
           {flagged && (
-            <div className="mx-4 mb-2 flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-700">
+            <div className="mx-4 mb-2 flex items-start gap-2 rounded-xl border border-blue-200 bg-blue-50 p-3 text-xs text-blue-700">
               <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
               <div>
                 <strong>Contact info removed.</strong> To protect both parties, phone numbers, emails,
@@ -291,7 +291,7 @@ export default function ChatPage() {
               <button
                 onClick={handleSend}
                 disabled={!text.trim()}
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-600 text-white hover:bg-amber-700 disabled:opacity-40 transition-all"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 transition-all"
               >
                 <Send className="h-4 w-4" />
               </button>

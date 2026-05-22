@@ -20,7 +20,7 @@ const STYLE_COLORS: Record<string, string> = {
   Scandinavian: "bg-sky-50 text-sky-700",
   Minimalist: "bg-stone-100 text-stone-700",
   Modern: "bg-violet-50 text-violet-700",
-  Japandi: "bg-amber-50 text-amber-700",
+  Japandi: "bg-blue-50 text-blue-700",
   Industrial: "bg-zinc-100 text-zinc-700",
   Luxe: "bg-yellow-50 text-yellow-700",
   Contemporary: "bg-indigo-50 text-indigo-700",
@@ -60,7 +60,7 @@ export default function IDDashboard() {
               </div>
               <div className="flex items-center gap-3 mt-1">
                 <span className="flex items-center gap-1 text-sm text-stone-500">
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                  <Star className="h-3.5 w-3.5 fill-blue-400 text-blue-400" />
                   {myProfile.rating} ({myProfile.reviewCount} reviews)
                 </span>
                 <span className="text-sm text-stone-400">{myProfile.projectsCompleted} projects</span>
@@ -80,7 +80,7 @@ export default function IDDashboard() {
         {/* Stats */}
         <div className="mb-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
-            { icon: Eye, label: "Active leads", value: openRequests.length, color: "bg-amber-50 text-amber-600" },
+            { icon: Eye, label: "Active leads", value: openRequests.length, color: "bg-blue-50 text-blue-600" },
             { icon: FileText, label: "Quotes submitted", value: myQuotes.length, color: "bg-sky-50 text-sky-600" },
             { icon: TrendingUp, label: "Shortlisted", value: myQuotes.filter((q) => q.status === "shortlisted").length, color: "bg-emerald-50 text-emerald-600" },
             { icon: DollarSign, label: "Accepted value", value: earned > 0 ? formatCurrency(earned) : "—", color: "bg-violet-50 text-violet-600" },
@@ -107,7 +107,7 @@ export default function IDDashboard() {
               }`}>
               {tab.label}
               {tab.key === "leads" && (
-                <span className="ml-1.5 rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-medium text-amber-700">
+                <span className="ml-1.5 rounded-full bg-blue-100 px-1.5 py-0.5 text-[10px] font-medium text-blue-700">
                   {openRequests.length}
                 </span>
               )}
@@ -150,7 +150,7 @@ export default function IDDashboard() {
                     <span key={s} className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${STYLE_COLORS[s] || "bg-stone-100 text-stone-600"}`}>{s}</span>
                   ))}
                   {req.renovationScope.map((s) => (
-                    <span key={s} className="rounded-full bg-amber-50 px-2.5 py-0.5 text-xs text-amber-700">{s}</span>
+                    <span key={s} className="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs text-blue-700">{s}</span>
                   ))}
                 </div>
 

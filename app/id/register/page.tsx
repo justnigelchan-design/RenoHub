@@ -69,10 +69,10 @@ export default function IDRegisterPage() {
       <div className="min-h-screen bg-stone-50 flex flex-col">
         <div className="border-b border-stone-100 bg-white px-4 py-4">
           <Link href="/" className="flex items-center gap-2 w-fit">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600">
               <Home className="h-4 w-4 text-white" strokeWidth={2.5} />
             </div>
-            <span className="text-lg font-bold text-stone-900">Reno<span className="text-amber-600">Hub</span></span>
+            <span className="text-lg font-bold text-stone-900">Reno<span className="text-blue-600">Hub</span></span>
           </Link>
         </div>
         <div className="flex flex-1 items-center justify-center px-4 py-16">
@@ -88,7 +88,7 @@ export default function IDRegisterPage() {
             </p>
             <div className="card p-5 mb-6 text-left space-y-3">
               {[
-                { icon: Clock, text: "Review takes 1–2 business days", color: "text-amber-500" },
+                { icon: Clock, text: "Review takes 1–2 business days", color: "text-blue-500" },
                 { icon: Shield, text: "We verify UEN and company details", color: "text-sky-500" },
                 { icon: Award, text: "Approved studios get verified badge", color: "text-emerald-500" },
               ].map(({ icon: Icon, text, color }) => (
@@ -110,10 +110,10 @@ export default function IDRegisterPage() {
       <div className="border-b border-stone-100 bg-white px-4 py-4">
         <div className="mx-auto max-w-7xl flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-600">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600">
               <Home className="h-4 w-4 text-white" strokeWidth={2.5} />
             </div>
-            <span className="text-lg font-bold text-stone-900">Reno<span className="text-amber-600">Hub</span></span>
+            <span className="text-lg font-bold text-stone-900">Reno<span className="text-blue-600">Hub</span></span>
           </Link>
           <Link href="/" className="btn-ghost flex items-center gap-1.5 text-sm">
             <ArrowLeft className="h-4 w-4" /> Back
